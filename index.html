@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+    <h1>Catálogo de Filmes</h1>
+    
+    <form id="cadastro-filme">
+        <h2>Adicionar Novo Filme</h2>
+        <div>
+            <label for="titulo">Título do Filme:</label>
+            <input type="text" id="titulo" required></textarea>
+    <div>
+
+    </div>
+         <label for="sinpse">sinopse</label>
+         <textarea id="sinipse" required></textarea>
+        </div>
+
+        <button type="submit">Adicionar Filme</button>
+    </form>
+
+    <hr>
+
+    <h2>minha lista de filmes</h2>
+
+    <div id="lista=filmes">
+     <p>nenhum filme cadastrado ainda.</p>
+</div>
+
+<script>
+    // 1. armazenamento de dados 
+    // array glubal que irá guadar todos os filmes como objetivos
+    // ex: [{ titulo: ´filme x´ , sinope y´}]
+    const catalogo = [];
+
+    // 2. CAPTURA DE ELEMENTOS DO DOM (document object model)
+    // capturamos os elementos html que vamos interagir, usando seus IDs.
+    const fort = document.getElementById(´lista-filmes´)
+    const listafilmescontainer = document.getElementById(´lista-filmes´);
+     //--------------------------------------------------------
+     // FUNÇÃO DE REMOÇÃO
+     //--------------------------------------------------------
+     /**
+      * remove um filme do array de dados e do elemento html na tela.
+      * @param {}
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
